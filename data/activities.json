@@ -12634,5 +12634,44 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i216356173",
+  "type": "Hike",
+  "start_date_local": "2026-11-30T11:04:19",
+  "distance": 5667.9,
+  "moving_time": 4539,
+  "icu_training_load": 31,
+  "source": "GARMIN_CONNECT",
+  "name": "Townsville Hiken",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i216536119",
+  "type": "Ride",
+  "start_date_local": "2026-11-30T15:10:50",
+  "distance": 35480.74,
+  "moving_time": 4249,
+  "icu_training_load": 49,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i216535734",
+  "type": "Ride",
+  "start_date_local": "2026-11-30T15:16:07",
+  "distance": 34118.6,
+  "moving_time": 4047,
+  "icu_training_load": 58,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
