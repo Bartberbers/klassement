@@ -12673,5 +12673,57 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i216593922",
+  "type": "VirtualRide",
+  "start_date_local": "2026-11-30T17:35:34",
+  "distance": 46999.57,
+  "moving_time": 5412,
+  "icu_training_load": 41,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Cycling",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i216600466",
+  "type": "WeightTraining",
+  "start_date_local": "2026-11-30T18:05:54",
+  "distance": null,
+  "moving_time": 4667,
+  "icu_training_load": 22,
+  "source": "GARMIN_CONNECT",
+  "name": "Kracht",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i216599383",
+  "type": "WeightTraining",
+  "start_date_local": "2026-11-30T18:22:18",
+  "distance": null,
+  "moving_time": 3544,
+  "icu_training_load": 20,
+  "source": "GARMIN_CONNECT",
+  "name": "Krachtsport",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i216621837",
+  "type": "WeightTraining",
+  "start_date_local": "2026-11-30T19:18:29",
+  "distance": null,
+  "moving_time": 3674,
+  "icu_training_load": 14,
+  "source": "GARMIN_CONNECT",
+  "name": "Strength",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
