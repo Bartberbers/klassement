@@ -12933,5 +12933,83 @@
   "athlete": "Mees",
   "athlete_id": "i418005",
   "manual": false
+ },
+ {
+  "id": "i218949541",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-06T09:58:26",
+  "distance": null,
+  "moving_time": 4088,
+  "icu_training_load": 53,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i218953163",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-06T09:58:31",
+  "distance": null,
+  "moving_time": 3898,
+  "icu_training_load": 54,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i218950356",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-06T09:59:57",
+  "distance": null,
+  "moving_time": 4198,
+  "icu_training_load": 64,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i219018495",
+  "type": "Rowing",
+  "start_date_local": "2026-12-06T12:29:53",
+  "distance": 9740.1,
+  "moving_time": 2686,
+  "icu_training_load": 43,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Roeien",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i219018697",
+  "type": "Rowing",
+  "start_date_local": "2026-12-06T12:30:19",
+  "distance": 9595.31,
+  "moving_time": 2525,
+  "icu_training_load": 33,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i219018696",
+  "type": "Rowing",
+  "start_date_local": "2026-12-06T12:30:50",
+  "distance": 9696.73,
+  "moving_time": 2599,
+  "icu_training_load": 38,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Roeien",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
