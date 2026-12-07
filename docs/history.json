@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-06T23:25",
+ "generated_at": "2026-12-07T17:09",
  "weeks": [
+  {
+   "label": "Week 49",
+   "sub": "30 – 6 december",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "winner": "Lelijkert Toon",
+   "score": 97.9,
+   "eq_km": 71.5,
+   "margin": 2.5,
+   "runner_up": "Mees"
+  },
   {
    "label": "Week 48",
    "sub": "23 – 29 november",
@@ -275,17 +286,6 @@
    "eq_km": 119.1,
    "margin": 12.7,
    "runner_up": "Mart"
-  },
-  {
-   "label": "Week 23",
-   "sub": "1 – 7 juni",
-   "start": "2026-06-01",
-   "end": "2026-06-07",
-   "winner": "Mees",
-   "score": 100.0,
-   "eq_km": 119.0,
-   "margin": 15.9,
-   "runner_up": "Lelijkert Toon"
   }
  ],
  "months": [
@@ -381,12 +381,12 @@
  "crowns": [
   {
    "name": "Lelijkert Toon",
-   "weeks": 11,
+   "weeks": 12,
    "months": 4
   },
   {
    "name": "Mees",
-   "weeks": 11,
+   "weeks": 10,
    "months": 4
   },
   {
