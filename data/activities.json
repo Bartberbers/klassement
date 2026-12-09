@@ -13115,5 +13115,44 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i220352131",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-09T12:42:24",
+  "distance": null,
+  "moving_time": 2202,
+  "icu_training_load": 34,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i220425343",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-09T15:01:02",
+  "distance": null,
+  "moving_time": 3036,
+  "icu_training_load": 41,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i220423801",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-09T15:03:29",
+  "distance": null,
+  "moving_time": 2586,
+  "icu_training_load": 34,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
