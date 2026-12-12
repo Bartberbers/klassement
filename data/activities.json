@@ -13193,5 +13193,57 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i221304340",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-11T14:42:30",
+  "distance": null,
+  "moving_time": 2111,
+  "icu_training_load": 28,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i221301082",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-11T14:43:19",
+  "distance": null,
+  "moving_time": 1723,
+  "icu_training_load": 17,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i221348991",
+  "type": "Run",
+  "start_date_local": "2026-12-11T16:23:37",
+  "distance": 7012.55,
+  "moving_time": 2192,
+  "icu_training_load": 36,
+  "source": "GARMIN_CONNECT",
+  "name": "Lochem Hardlopen",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i221382965",
+  "type": "VirtualRow",
+  "start_date_local": "2026-12-11T17:54:05",
+  "distance": null,
+  "moving_time": 2393,
+  "icu_training_load": 28,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorroeien",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
