@@ -13375,5 +13375,70 @@
   "athlete": "Mart",
   "athlete_id": "i419272",
   "manual": false
+ },
+ {
+  "id": "i222940759",
+  "type": "Rowing",
+  "start_date_local": "2026-12-15T08:46:44",
+  "distance": 18466.37,
+  "moving_time": 5403,
+  "icu_training_load": 56,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i223007407",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-15T11:35:25",
+  "distance": null,
+  "moving_time": 3516,
+  "icu_training_load": 13,
+  "source": "GARMIN_CONNECT",
+  "name": "Kracht",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i223059766",
+  "type": "Run",
+  "start_date_local": "2026-12-15T13:23:10",
+  "distance": 7567.09,
+  "moving_time": 2294,
+  "icu_training_load": 40,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Hardlopen",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i223223979",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-15T18:18:51",
+  "distance": null,
+  "moving_time": 5667,
+  "icu_training_load": 39,
+  "source": "GARMIN_CONNECT",
+  "name": "Krachtsport",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i223215707",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-15T18:19:33",
+  "distance": null,
+  "moving_time": 4665,
+  "icu_training_load": 13,
+  "source": "GARMIN_CONNECT",
+  "name": "Strength",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
