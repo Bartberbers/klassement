@@ -13377,6 +13377,19 @@
   "manual": false
  },
  {
+  "id": "i223449632",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-14T17:11:26",
+  "distance": 26347.57,
+  "moving_time": 3594,
+  "icu_training_load": 30,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorcycling",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
   "id": "i222940759",
   "type": "Rowing",
   "start_date_local": "2026-12-15T08:46:44",
@@ -13439,6 +13452,32 @@
   "name": "Strength",
   "athlete": "Bart",
   "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i223538440",
+  "type": "Swim",
+  "start_date_local": "2026-12-16T14:17:59",
+  "distance": 2375.0,
+  "moving_time": 2726,
+  "icu_training_load": 20,
+  "source": "GARMIN_CONNECT",
+  "name": "Zwembad",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i223552994",
+  "type": "Ride",
+  "start_date_local": "2026-12-16T14:36:30",
+  "distance": 40067.35,
+  "moving_time": 5160,
+  "icu_training_load": 42,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
   "manual": false
  }
 ]
