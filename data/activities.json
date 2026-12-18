@@ -13570,5 +13570,18 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i224322955",
+  "type": "Rowing",
+  "start_date_local": "2026-12-18T07:05:01",
+  "distance": 15588.53,
+  "moving_time": 4702,
+  "icu_training_load": 45,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
