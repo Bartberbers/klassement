@@ -13583,5 +13583,44 @@
   "athlete": "Bart",
   "athlete_id": "i429839",
   "manual": false
+ },
+ {
+  "id": "i224430149",
+  "type": "Ride",
+  "start_date_local": "2026-12-18T12:38:08",
+  "distance": 35106.61,
+  "moving_time": 4112,
+  "icu_training_load": 46,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i224437711",
+  "type": "Run",
+  "start_date_local": "2026-12-18T13:28:25",
+  "distance": 6091.3,
+  "moving_time": 2099,
+  "icu_training_load": 32,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Hardlopen",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i224531519",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-18T16:11:32",
+  "distance": 46177.42,
+  "moving_time": 5396,
+  "icu_training_load": 60,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Cycling",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
