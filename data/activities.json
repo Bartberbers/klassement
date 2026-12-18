@@ -13533,6 +13533,19 @@
   "manual": false
  },
  {
+  "id": "i224136145",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-17T18:00:32",
+  "distance": null,
+  "moving_time": 5487,
+  "icu_training_load": 25,
+  "source": "GARMIN_CONNECT",
+  "name": "Kracht",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
   "id": "i224131004",
   "type": "WeightTraining",
   "start_date_local": "2026-12-17T18:11:13",
@@ -13543,6 +13556,19 @@
   "name": "Strength",
   "athlete": "Bart",
   "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i224136972",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-17T18:12:54",
+  "distance": null,
+  "moving_time": 4625,
+  "icu_training_load": 33,
+  "source": "GARMIN_CONNECT",
+  "name": "Krachtsport",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
   "manual": false
  }
 ]
