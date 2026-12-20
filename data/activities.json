@@ -13713,5 +13713,57 @@
   "athlete": "Bart",
   "athlete_id": "i429839",
   "manual": false
+ },
+ {
+  "id": "i225291072",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-20T11:58:52",
+  "distance": null,
+  "moving_time": 2758,
+  "icu_training_load": 25,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Cycling",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i225349922",
+  "type": "Swim",
+  "start_date_local": "2026-12-20T13:21:17",
+  "distance": 2050.0,
+  "moving_time": 2500,
+  "icu_training_load": 18,
+  "source": "GARMIN_CONNECT",
+  "name": "Zwembad",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i225412383",
+  "type": "Ride",
+  "start_date_local": "2026-12-20T13:38:05",
+  "distance": 83960.73,
+  "moving_time": 9761,
+  "icu_training_load": 116,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i225412480",
+  "type": "Ride",
+  "start_date_local": "2026-12-20T13:38:06",
+  "distance": 83703.53,
+  "moving_time": 9706,
+  "icu_training_load": 150,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Wegwielrennen",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
