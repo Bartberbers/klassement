@@ -13817,5 +13817,18 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i226260473",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-22T09:29:21",
+  "distance": null,
+  "moving_time": 4120,
+  "icu_training_load": 10,
+  "source": "GARMIN_CONNECT",
+  "name": "Kracht",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
  }
 ]
