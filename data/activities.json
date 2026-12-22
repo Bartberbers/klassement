@@ -13830,5 +13830,44 @@
   "athlete": "Mees",
   "athlete_id": "i418005",
   "manual": false
+ },
+ {
+  "id": "i226373772",
+  "type": "Run",
+  "start_date_local": "2026-12-22T13:44:56",
+  "distance": 9661.56,
+  "moving_time": 3428,
+  "icu_training_load": 39,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Hardlopen",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
+ },
+ {
+  "id": "i226508963",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-22T18:02:53",
+  "distance": null,
+  "moving_time": 5477,
+  "icu_training_load": 15,
+  "source": "GARMIN_CONNECT",
+  "name": "Strength",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i226510996",
+  "type": "WeightTraining",
+  "start_date_local": "2026-12-22T18:02:57",
+  "distance": null,
+  "moving_time": 5239,
+  "icu_training_load": 45,
+  "source": "GARMIN_CONNECT",
+  "name": "Krachtsport",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
