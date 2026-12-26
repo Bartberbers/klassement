@@ -13999,5 +13999,18 @@
   "athlete": "Mees",
   "athlete_id": "i418005",
   "manual": false
+ },
+ {
+  "id": "i227970237",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-26T10:44:47",
+  "distance": null,
+  "moving_time": 4636,
+  "icu_training_load": 55,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Cycling",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
