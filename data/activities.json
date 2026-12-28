@@ -14090,5 +14090,57 @@
   "athlete": "Mees",
   "athlete_id": "i418005",
   "manual": false
+ },
+ {
+  "id": "i228812540",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-28T08:54:12",
+  "distance": 100145.12,
+  "moving_time": 11726,
+  "icu_training_load": 134,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoorcycling",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i228754584",
+  "type": "Run",
+  "start_date_local": "2026-12-28T09:03:19",
+  "distance": 8170.31,
+  "moving_time": 2559,
+  "icu_training_load": 42,
+  "source": "GARMIN_CONNECT",
+  "name": "Oosterhout Hardlopen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i228848844",
+  "type": "VirtualRide",
+  "start_date_local": "2026-12-28T11:13:41",
+  "distance": 63041.83,
+  "moving_time": 7205,
+  "icu_training_load": 76,
+  "source": "GARMIN_CONNECT",
+  "name": "Indoor Cycling",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i228925285",
+  "type": "Rowing",
+  "start_date_local": "2026-12-28T13:55:29",
+  "distance": 16505.02,
+  "moving_time": 4776,
+  "icu_training_load": 55,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
  }
 ]
