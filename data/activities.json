@@ -14142,5 +14142,44 @@
   "athlete": "Bart",
   "athlete_id": "i429839",
   "manual": false
+ },
+ {
+  "id": "i228954449",
+  "type": "Ride",
+  "start_date_local": "2026-12-28T14:52:01",
+  "distance": 39325.72,
+  "moving_time": 5561,
+  "icu_training_load": 42,
+  "source": "GARMIN_CONNECT",
+  "name": "Maastricht Wegwielrennen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i229112678",
+  "type": "Ride",
+  "start_date_local": "2026-12-28T15:08:39",
+  "distance": 41531.39,
+  "moving_time": 11881,
+  "icu_training_load": 64,
+  "source": "GARMIN_CONNECT",
+  "name": "Gooise Meren Fietsen",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
+ },
+ {
+  "id": "i228967140",
+  "type": "Run",
+  "start_date_local": "2026-12-28T16:23:43",
+  "distance": 5618.6,
+  "moving_time": 1943,
+  "icu_training_load": 20,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Hardlopen",
+  "athlete": "Mart",
+  "athlete_id": "i419272",
+  "manual": false
  }
 ]
