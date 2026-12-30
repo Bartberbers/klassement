@@ -14233,5 +14233,44 @@
   "athlete": "Bart",
   "athlete_id": "i429839",
   "manual": false
+ },
+ {
+  "id": "i229813809",
+  "type": "Rowing",
+  "start_date_local": "2026-12-30T09:15:34",
+  "distance": 20082.02,
+  "moving_time": 5451,
+  "icu_training_load": 93,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Roeien",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
+ },
+ {
+  "id": "i229813637",
+  "type": "Rowing",
+  "start_date_local": "2026-12-30T09:15:50",
+  "distance": 20004.91,
+  "moving_time": 5389,
+  "icu_training_load": 77,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Rowing",
+  "athlete": "Bart",
+  "athlete_id": "i429839",
+  "manual": false
+ },
+ {
+  "id": "i229813790",
+  "type": "Rowing",
+  "start_date_local": "2026-12-30T09:16:38",
+  "distance": 19966.66,
+  "moving_time": 5283,
+  "icu_training_load": 77,
+  "source": "GARMIN_CONNECT",
+  "name": "Utrecht Roeien",
+  "athlete": "Lelijkert Toon",
+  "athlete_id": "i418023",
+  "manual": false
  }
 ]
