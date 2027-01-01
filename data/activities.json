@@ -14285,5 +14285,18 @@
   "athlete": "Lelijkert Toon",
   "athlete_id": "i418023",
   "manual": false
+ },
+ {
+  "id": "i230939836",
+  "type": "Run",
+  "start_date_local": "2027-01-01T17:12:14",
+  "distance": 7277.74,
+  "moving_time": 2987,
+  "icu_training_load": 45,
+  "source": "GARMIN_CONNECT",
+  "name": "Pretoria Hardlopen",
+  "athlete": "Mees",
+  "athlete_id": "i418005",
+  "manual": false
  }
 ]
